@@ -1,1 +1,12 @@
+# robots.txt for kouji-oka.org
+# 油絵画家 岡 宏治 公式サイト
+
+User-agent: *
+Allow: /
+
+# サイトマップの場所
+Sitemap: https://kouji-oka.org/sitemap.xml
+
+# クロール不要なファイル
+Disallow: /redirect.html
 
